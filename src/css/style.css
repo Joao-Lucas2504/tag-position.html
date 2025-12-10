@@ -1,0 +1,36 @@
+section#conteudo1 {
+    position: relative;
+    display: inline-block;
+    left: 92%;
+    width: 100px;
+    height: 100px;
+    background-color: greenyellow;
+ }
+
+ section#conteudo2 {
+    position: relative;
+    display: inline-block;
+    right: 6%;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+ }
+
+div#conteudo3 {
+    position: relative;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background-color: cadetblue;
+    bottom: 50%;
+    right: 6%;
+}
+
+div#conteudo4 {
+    position: relative;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    left: 50%;
+    background-color: palegoldenrod;
+}
